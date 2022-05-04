@@ -25,17 +25,31 @@
 
 * A-0 (контекстная диаграмма)
 
-![none](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/1.jpg)
+![none](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/01_A0.png)
 
 * A0 (диаграмма верхнего уровня)
 
 ![A0](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/02_A0.png)
 
-* A3 (декомпозиция процесса/процессов внутренней среды)
+* A1 (декомпозиция блока "Управление продажами")
 
-![A3](myrep\a3.jpg)
+![A1](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/03_A1.png)
 
-...
+* A2 (декомпозиция блока "Подготовка электронной техники")
+
+![A2](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/04_A2.png)
+
+* A3 (декомпозиция блока "Заключение договора")
+
+![A3](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/05_A3.png)
+
+* A4 (декомпозиция блока "Выдача электронной техники")
+
+![A4](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/06_A4.png)
+
+* A5 (декомпозиция блока "Получение обратной связи")
+
+![A5](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/07_A5.png)
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD) [✋](https://github.com/stankin/design-part-2/wiki/LR-2)
 
