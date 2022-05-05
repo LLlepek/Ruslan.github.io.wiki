@@ -37,19 +37,19 @@
 
 * A2 (декомпозиция блока "Подготовка электронной техники")
 
-![A2](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/05_A2.png)
+![A2](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/06_A2.png)
 
 * A3 (декомпозиция блока "Заключение договора")
 
-![A3](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/06_A3.png)
+![A3](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/08_A3.png)
 
 * A4 (декомпозиция блока "Выдача электронной техники")
 
-![A4](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/07_A4.png)
+![A4](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/09_A4.png)
 
 * A5 (декомпозиция блока "Получение обратной связи")
 
-![A5](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/08_A5.png)
+![A5](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/11_A5.png)
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD) [✋](https://github.com/stankin/design-part-2/wiki/LR-2)
 
@@ -59,13 +59,25 @@
 
 **Допустимые виды хранилищ и их размещение:** базы данных
 
+* A12 Автоматизация процесса А12
+
+![13](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/04_A12.png)
+
 * A13 Автоматизация процесса А13
 
-![13](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/04_A13.png)
+![A13](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/05_A13.png)
 
-* A32 Автоматизация процесса А32
+* A22 Автоматизация процесса А22
 
-![A32](myrep\a32.jpg)
+![A22](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/07_A22.png)
+
+* A13 Автоматизация процесса А41
+
+![A41](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/10_A41.png)
+
+* A52 Автоматизация процесса А52
+
+![A52](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/12_A52.png)
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
