@@ -134,20 +134,19 @@
 | Руководитель | Поставить камеру с записью звука | Сотрудник будет знать что его могут проверить |
 | Руководитель | Предложить сувенир, за отзыв | Клиент будет замотивирован оставить отзыв |
 
-**4.10 Временные параметры:**
+* **Триггер (событие, стартующее прецедент):** необходимость проанализировать работу предприятия
 
-* **Триггер (событие, стартующее прецедент):** <управляющий поток>
+* **Номинальная частота повторения прецедента:** 1 раз в неделю
 
-* **Номинальная частота повторения прецедента:** <n раз в смену/сутки/месяц/квартал/год...>
-
-* **Продолжительность прецедента:** <n нормочасов>
+* **Продолжительность прецедента:** 1 час
 
 ### 5. Описание структуры объекта [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате ERD (Class) [✋](https://github.com/stankin/design-part-2/wiki/LR-5)
 
-* **Описываемый объект:** <программа, модуль, сообщение, база данных...>
+* **Описываемый объект:** модуль анализа
 
 * **Диаграмма UML Class:**
-![p5](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
+
+![p5](https://www.plantuml.com/plantuml/png/NL71Jkf055qpNp4_m0-ynGkYCM4Z9YnSag4peHFQ3hcTec184ADh5owC2rR6kAn4ZOBo3NV-oDiss4AxQC-vPyuvjst4Le1Dme350nqD1OYGUu68Otx9QatX3VfWaaWUci00F_ErLQns063E2wOPa8I41gI2AZLblfQAUngyG1NleRA-aJ5ZXVyf64aXdFEMxERW7zUHpGXySNCtmqztWolSu5jbyeGFk20y4k3v0dBk6T_n1rDUohJiTeo5aZWILX6Iz63JROEsdUZHNmLZ9vMSUqpT7DFjcOowmoLH6pVRYr-usxp0YkIbmICL_wQR9fbHjWv-xP_4LtU5QtUD7pHTOehhmg7icAzHLDpVwRZLtlNhQR2-5EDAQNKnLA1LvAbTQKS40iQbrqaIzXHvaqU_oAShZwlN_nSVgeJPps8D5Saa37u1)
 
 ### 6. Описание алгоритма [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Sequence) [✋](https://github.com/stankin/design-part-2/wiki/LR-6)
 
