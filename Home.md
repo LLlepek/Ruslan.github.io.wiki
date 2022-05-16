@@ -71,13 +71,13 @@
 
 ![A22](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/07_A22.png)
 
-* A13 Автоматизация процесса А41
+* A13 Автоматизация процесса А42
 
-![A41](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/10_A41.png)
+![A42](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/10_A42.png)
 
-* A52 Автоматизация процесса А52
+* A53 Автоматизация процесса А52
 
-![A52](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/12_A52.png)
+![A53](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/12_A53.png)
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
