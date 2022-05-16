@@ -160,11 +160,12 @@
 * **Описываемый объект:** <комплект поставки>
 
 * **Диаграмма UML Component:**
-![p7](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
+
+![p7](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuIhEpimhI2nAp5L8piyjoCzBpIjHgEPoIapEJY_AByrBSSxFoIzI2C_8B4dbSYmgoY-723Zb05LmEUKNfQGM8OlKSY6Pc9bNabgKbfYSIfc928T5NrXuOUl5XWkRG6IiGcAnWeiJYlIi2xilxBYmzSBUYqrWwO0W5EdvGBqxW4hsNTW6KWHI2bOMd5fKbbh4nQMXgQ0K7EYZ11BpCGHp7GCy8LmZBgw080LT4CF724X3zK0e81-etiSGI0DTv92Qbm8CMm00)
 
 ### 8. Демонстрация реализации (личная страница)
 
-<ссылка или скриншоты>
+[Страница](https://github.com/LLlepek/Ruslan.github.io/wiki)
 
 ### 9. Подготовка к интерпретации построенных моделей
 
