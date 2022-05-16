@@ -150,10 +150,10 @@
 
 ### 6. Описание алгоритма [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Sequence) [✋](https://github.com/stankin/design-part-2/wiki/LR-6)
 
-* **Описываемые процессы и потоки данных:** ???
+* **Описываемые процессы и потоки данных:** A12
 
 * **Диаграмма UML Sequence:**
-![p6](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/<user/user.github.io/master/<path><file>)
+![p6](http://www.plantuml.com/plantuml/png/pLHBRjH04DttALgpvm8iKAxI_aXOn7Pazx1EJ48M3aAmGKBYmm6GEgEOc37sNA7gHhmgoJ8JHOA4pIoicNBt-rIzaezgxog_pezD_I8hJbpbSfkNHHa_hyeyjRvQfyQus9ULNT5NVaLRccY3vuPwRgYZWQzMrjLsNQUL0TvdSNRY2e_h7scW7bT6RYpj-1J50EGFUGNqMyN5nvb9d7UHgrDWtb6WMmeM_856G5k-q7j9f3wobywdAhPKGc7abNtoJ8gdbZvHW4xWHWnOc1uXlCDl3utlVCxdCB7LuusSyHatV6Nv37yRFaMVD-AHjDkL0IcuLHRadu7Rub8xqqyg42nO9xJvYzl7gDpjuJstT2s4LiZv4YqD444B2XZvjLGxwcIocaXuo1I-g6sTjhY2F4209X6G7oXeOh2y5uNqUctvpVszYJKDRr9m1oGM18-YwUUUsoK_H9j4iscJf7yUt1dzjtd4r8ixI8U5N8Pw2O7choxlJ-3Vp7TYteAkKn-womzQFrcVMp1kk7t4PkqJ7EpIB2PbieUq5gXdPu4l_YVpexH8yENy3G00)
 
 ### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
 
