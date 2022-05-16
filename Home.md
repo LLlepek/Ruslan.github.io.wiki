@@ -71,7 +71,7 @@
 
 ![A22](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/07_A22.png)
 
-* A13 Автоматизация процесса А42
+* A42 Автоматизация процесса А42
 
 ![A42](https://github.com/LLlepek/Ruslan.github.io/blob/main/Курсовая%20работа/10_A42.png)
 
